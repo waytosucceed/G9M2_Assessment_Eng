@@ -1,0 +1,200 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    {
+        "heading": "Tone, Point of View, and Author’s Purpose",
+        "questions": [
+  {
+    "questionNo": 1,
+    "question": "Read the passage below:<br><i style='font-size:2.2rem'>The committee reviewed the proposal with careful attention to detail. Each claim was cross-checked against existing data, and unsupported assumptions were flagged for revision. No personal opinions were expressed, and the final report focused strictly on evidence and feasibility.</i><br>What is the tone of this passage?",
+    "options": [
+      { "text": "Critical and sarcastic" },
+      { "text": "Neutral and analytical" },
+      { "text": "Angry and dismissive" },
+      { "text": "Excited and celebratory" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "What is the point of view used in this passage?<br><i style='font-size:2.2rem'>Marcus adjusted his tie and smiled at the audience, confident that his speech had gone exactly as planned. What he didn’t realise was that several listeners noticed the hesitation in his voice and doubted his sincerity.</i>",
+    "options": [
+      { "text": "First-person" },
+      { "text": "Second-person" },
+      { "text": "Third-person limited" },
+      { "text": "Third-person omniscient" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "What is the author’s primary purpose in this passage?<br><i style='font-size:2.2rem'>For decades, wetlands were drained to make room for expanding cities, often without consideration of long-term consequences. These ecosystems play a crucial role in flood control, water purification, and biodiversity conservation. Protecting wetlands is not merely an environmental concern but an essential step toward sustainable development.</i>",
+    "options": [
+      { "text": "To narrate a personal experience" },
+      { "text": "To persuade readers to value wetland conservation" },
+      { "text": "To entertain readers with descriptive language" },
+      { "text": "To provide step-by-step instructions for conservation" }
+    ],
+    "answer": 1
+  }
+]           
+      },
+      {
+        "heading": "Verbs (Part 1 and 2)",
+        "questions": [
+  {
+    "questionNo": 4,
+    "question": "Which sentence correctly uses an auxiliary verb supporting a main verb?",
+    "options": [
+      { "text": "The scientist publishes research regularly." },
+      { "text": "The train departs at dawn every day." },
+      { "text": "The manager has approved the proposal." },
+      { "text": "Birds migrate during the winter months." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Which sentence contains an <u>intransitive verb</u>?",
+    "options": [
+      { "text": "The chef prepared a delicious meal." },
+      { "text": "The baby slept peacefully through the night." },
+      { "text": "The teacher explained the lesson clearly." },
+      { "text": "The artist painted a large mural." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": "Which sentence demonstrates the correct use of a transitive verb?",
+    "options": [
+      { "text": "The hikers rested near the stream." },
+      { "text": "The clock ticked loudly in the hall." },
+      { "text": "The lawyer presented strong evidence." },
+      { "text": "The child laughed uncontrollably." }
+    ],
+    "answer": 2
+  }
+]
+
+      },
+      {
+        "heading": "Adjectives (Part 1 and 2)",
+        "questions": [
+  {
+    "questionNo": 7,
+    "question": "In the sentence below, which word functions as a quantitative adjective?<br><i style='font-size:2.2rem'>Several volunteers offered assistance during the emergency drill.</i>",
+    "options": [
+      { "text": "volunteers" },
+      { "text": "offered" },
+      { "text": "several" },
+      { "text": "during" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which sentence correctly uses a demonstrative adjective to modify a noun?",
+    "options": [
+      { "text": "<u>Those</u> were placed carefully on the shelf." },
+      { "text": "<u>This</u> belongs to the archives now." },
+      { "text": "<u>That</u> manuscript contains rare illustrations." },
+      { "text": "<u>These</u> were approved without revisions." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Which option contains a possessive adjective rather than a possessive pronoun?",
+    "options": [
+      { "text": "The final decision is <u>hers</u> to make." },
+      { "text": "<u>Their</u> analysis was supported by strong evidence." },
+      { "text": "The responsibility is <u>yours</u> now." },
+      { "text": "That victory was <u>mine</u> alone." }
+    ],
+    "answer": 1
+  }
+]
+       
+      },
+      {
+        "heading": "Subject and Predicate",
+        "questions": [
+  {
+    "questionNo": 10,
+    "question": "Identify the complete predicate in the sentence below:<br><i style='font-size:2.2rem'>The ancient lighthouse on the rocky cliff guided sailors safely through the stormy night.</i>",
+    "options": [
+      { "text": "guided sailors" },
+      { "text": "guided sailors safely through the stormy night" },
+      { "text": "The ancient lighthouse" },
+      { "text": "on the rocky cliff" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": "Which sentence contains a simple subject and a simple predicate?",
+    "options": [
+      { "text": "The tall trees and dense bushes blocked the narrow path." },
+      { "text": "The committee discussed and approved the proposal." },
+      { "text": "The thunder echoed across the valley." },
+      { "text": "The teacher and the students were preparing for the event." }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Read the sentence and identify the simple predicate:<br><i style='font-size:2.2rem'>After months of practice, the debate team confidently presented their arguments.</i>",
+    "options": [
+      { "text": "presented" },
+      { "text": "confidently presented" },
+      { "text": "presented their arguments" },
+      { "text": "the debate team" }
+    ],
+    "answer": 0
+  }
+]
+          
+      },
+      {
+        "heading": "Phrases and Clauses",
+        "questions": [
+  {
+    "questionNo": 13,
+    "question": "Which sentence contains a restrictive adjective clause?",
+    "options": [
+      { "text": "The novel, which was published last year, won several awards." },
+      { "text": "Students who submit their assignments late will lose marks." },
+      { "text": "The museum, which houses ancient artefacts, closes at six." },
+      { "text": "My brother, who lives in Wellington, is visiting us soon." }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": "Identify the independent clause in the sentence below:<br><i style='font-size:2.2rem'>Although the forecast predicted heavy rain, the hikers continued their journey through the hills.</i>",
+    "options": [
+      { "text": "Although the forecast predicted heavy rain" },
+      { "text": "the hikers continued their journey through the hills" },
+      { "text": "predicted heavy rain" },
+      { "text": "Although the forecast" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": "What type of phrase is “under the old wooden bridge” in the sentence below?<br><i style='font-size:2.2rem'>The children discovered a hidden box under the old wooden bridge.</i>",
+    "options": [
+      { "text": "Noun phrase" },
+      { "text": "Adjectival phrase" },
+      { "text": "Prepositional phrase" },
+      { "text": "Appositive phrase" }
+    ],
+    "answer": 2
+  }
+]
+
+                 
+      }
+  ]
+}
